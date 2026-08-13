@@ -78,13 +78,13 @@ pip install python-docx
 Redact the supplied document:
 
 ```bash
-python redact_pii.py "Red Herring Prospectus(1).docx" redacted_output.docx
+python redact_pii.py "Red Herring Prospectus.docx" redacted_output.docx
 ```
 
 Run the evaluation:
 
 ```bash
-python evaluate_redaction.py "Red Herring Prospectus(1).docx" redacted_output.docx
+python evaluate_redaction.py "Red Herring Prospectus.docx" redacted_output.docx
 ```
 
 ## Files
